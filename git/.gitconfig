@@ -1,0 +1,17 @@
+[user]
+	email = joaogfurlan@hotmail.co.uk
+	name = jgfurlan
+[init]
+	defaultBranch = main
+[credential "https://github.com"]
+	helper =
+	helper = !gh auth git-credential
+[credential "https://gist.github.com"]
+	helper =
+	helper = !gh auth git-credential
+[credential "https://gitlab.com"]
+	helper =
+	helper = !glab auth git-credential
+# Config da máquina (ex.: e-mail do trabalho no Mac) fica em ~/.gitconfig.local
+[include]
+	path = ~/.gitconfig.local

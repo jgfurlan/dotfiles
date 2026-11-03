@@ -1,0 +1,61 @@
+{
+  "providers": {
+    "openrouter": {
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "api": "openai",
+      "apiKey": "<REPLACE_ME>",
+      "models": [
+        {
+          "id": "moonshotai/kimi-k2.6",
+          "input": [
+            "text"
+          ]
+        }
+      ]
+    },
+    "local_nim": {
+      "api": "openai",
+      "baseUrl": "http://localhost:8000/v1",
+      "apiKey": "not-needed",
+      "models": [
+        {
+          "id": "meta/llama3-8b-instruct",
+          "input": [
+            "text"
+          ]
+        },
+        {
+          "id": "qwen/qwen2.5-coder-7b-instruct",
+          "input": [
+            "text"
+          ]
+        }
+      ]
+    },
+    "nvidia": {
+      "api": "openai",
+      "baseUrl": "https://integrate.api.nvidia.com/v1",
+      "apiKey": "<REPLACE_ME>",
+      "models": [
+        {
+          "id": "moonshotai/kimi-k2.6",
+          "input": [
+            "text"
+          ]
+        },
+        {
+          "id": "deepseek-ai/deepseek-coder-6.7b-instruct",
+          "input": [
+            "text"
+          ]
+        },
+        {
+          "id": "meta/llama-3.1-8b-instruct",
+          "input": [
+            "text"
+          ]
+        }
+      ]
+    }
+  }
+}

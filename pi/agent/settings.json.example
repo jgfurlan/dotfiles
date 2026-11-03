@@ -1,0 +1,48 @@
+{
+  "lastChangelogVersion": "0.79.9",
+  "packages": [
+    "git:github.com/xRyul/pi-nvidia-nim",
+    "git:github.com/multica-ai/andrej-karpathy-skills"
+  ],
+  "defaultProvider": "nvidia-nim",
+  "defaultModel": "qwen/qwen2.5-coder-32b-instruct",
+  "defaultThinkingLevel": "high",
+  "theme": "light",
+  "warnings": {
+    "anthropicExtraUsage": true
+  },
+  "treeFilterMode": "default",
+  "doubleEscapeAction": "tree",
+  "collapseChangelog": true,
+  "mcp": {
+    "linear": {
+      "type": "local",
+      "command": [
+        "/usr/sbin/npx",
+        "-y",
+        "@tacticlaunch/mcp-linear"
+      ],
+      "env": {
+        "LINEAR_API_KEY": "<REPLACE_ME>"
+      },
+      "enabled": true
+    },
+    "github": {
+      "type": "local",
+      "command": [
+        "/usr/sbin/npx",
+        "-y",
+        "@modelcontextprotocol/server-github"
+      ],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "<REPLACE_ME>"
+      },
+      "enabled": true
+    }
+  },
+  "retry": {
+    "maxRetries": 5,
+    "exponentialBackoff": true,
+    "baseDelayMs": 1000
+  }
+}

@@ -1,0 +1,6 @@
+@fsouza/prettierd
+@google/gemini-cli
+@railway/cli
+fd-find
+pnpm
+tree-sitter-cli

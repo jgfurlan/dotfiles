@@ -1,0 +1,5 @@
+.secrets
+*.local
+.DS_Store
+pi/agent/auth.json
+pi/agent/sessions/

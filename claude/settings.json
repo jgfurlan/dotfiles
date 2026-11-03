@@ -1,0 +1,31 @@
+{
+  "enabledPlugins": {
+    "caveman@caveman": true,
+    "warp@claude-code-warp": true
+  },
+  "extraKnownMarketplaces": {
+    "caveman": {
+      "source": {
+        "source": "github",
+        "repo": "JuliusBrussee/caveman"
+      }
+    },
+    "karpathy-skills": {
+      "source": {
+        "source": "github",
+        "repo": "forrestchang/andrej-karpathy-skills"
+      }
+    },
+    "claude-code-warp": {
+      "source": {
+        "source": "github",
+        "repo": "warpdotdev/claude-code-warp"
+      }
+    }
+  },
+  "awaySummaryEnabled": false,
+  "theme": "dark-ansi",
+  "precomputeCompactionEnabled": false,
+  "showTurnDuration": false,
+  "agentPushNotifEnabled": true
+}
